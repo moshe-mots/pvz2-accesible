@@ -18,11 +18,21 @@ El mod sigue en pruebas y puede tener fallos.
 
 Este mod funciona sobre Plants vs. Zombies 2: Reflourished, una versión del juego hecha por aficionados, con más mundos y contenido que el original. Estamos trabajando para que sus 17 mundos se puedan jugar con el narrador.
 
-El juego no está incluido aquí. Descárgalo de los sitios que indica su propia comunidad:
+El juego no está incluido aquí. Descárgalo de estos enlaces.
 
-- [Guía de instalación de Reflourished, en inglés](https://reflourished.fandom.com/wiki/Installation_Guide). Ahí están los enlaces de descarga en Google Drive y MEGA.
+### Para Android
+
+- [Descarga de Reflourished en Google Drive](https://drive.google.com/drive/folders/1y5lVZh-flKWxpeXSFYJprzJlL4Jlcfm4?usp=sharing).
+- [Descarga de Reflourished en MEGA](https://mega.nz/folder/yHxTTbhY#zWMzwNxQZrBw38ZqM32wJQ).
+- [Guía de instalación de la comunidad, en inglés](https://reflourished.fandom.com/wiki/Installation_Guide).
 
 Necesitas la versión 1.5.0 y un teléfono Android de 64 bits. La primera vez, el juego descarga muchos datos, así que conviene usar wifi.
+
+### Para Windows
+
+- [Reflourished para Windows, proyecto Reflourished-Darwin](https://github.com/oenderg/Reflourished-Darwin/releases/latest). Es de otro autor y está en inglés.
+
+Por ahora esa versión no lleva el narrador. Más adelante publicaremos aquí el mod para Windows.
 
 ## Cómo se instalará el mod
 
