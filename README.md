@@ -10,7 +10,60 @@ El mod solo lee lo que pasa en el juego y hace toques normales por ti. No regala
 
 ## Estado del proyecto
 
-Está en pruebas y todavía no hay ninguna descarga pública. Puede tener fallos. La primera versión será para Android; la de Windows vendrá después.
+La primera versión será para Android. El mod ya funciona, pero la descarga para todos todavía se está preparando y aparecerá en esta página. La versión de Windows vendrá después.
+
+El mod sigue en pruebas y puede tener fallos.
+
+## El juego: Reflourished
+
+Este mod funciona sobre Plants vs. Zombies 2: Reflourished, una versión del juego hecha por aficionados, con más mundos y contenido que el original. Estamos trabajando para que sus 17 mundos se puedan jugar con el narrador.
+
+El juego no está incluido aquí. Descárgalo de los sitios que indica su propia comunidad:
+
+- [Guía de instalación de Reflourished, en inglés](https://reflourished.fandom.com/wiki/Installation_Guide). Ahí están los enlaces de descarga en Google Drive y MEGA.
+
+Necesitas la versión 1.5.0 y un teléfono Android de 64 bits. La primera vez, el juego descarga muchos datos, así que conviene usar wifi.
+
+## Cómo se instalará el mod
+
+Todo se hará desde el teléfono, sin computadora:
+
+1. Descargas el APK de Reflourished 1.5.0.
+2. Descargas de esta página el instalador del mod.
+3. El instalador une el mod con tu copia del juego y crea la versión accesible.
+4. Instalas esa versión.
+
+El instalador todavía no está disponible.
+
+## Si ya juegas Reflourished: guarda tu partida
+
+Si ya tienes el juego instalado, tendrás que desinstalarlo antes de poner la versión accesible. Al desinstalarlo se borra tu partida. Para no perderla, copia antes el archivo `pp.dat`.
+
+La ruta del archivo en el teléfono es:
+
+`Android/data/com.ea.game.pvz2_rfl/files/No_Backup/pp.dat`
+
+Muchos teléfonos no dejan abrir esa carpeta con el explorador de archivos. Lo más seguro es usar una computadora y un cable USB.
+
+### Antes de desinstalar: copiar
+
+1. Cierra el juego por completo.
+2. Conecta el teléfono a la computadora y elige «Transferir archivos» en el teléfono.
+3. En la computadora, abre el teléfono y entra en el almacenamiento interno.
+4. Entra en `Android`, luego en `data`, luego en `com.ea.game.pvz2_rfl`, luego en `files` y luego en `No_Backup`.
+5. Copia el archivo `pp.dat` y pégalo en una carpeta de tu computadora, por ejemplo en Documentos.
+6. Comprueba que la copia está ahí antes de desinstalar nada.
+
+### Después de instalar: pegar
+
+1. Desinstala el juego anterior e instala la versión accesible.
+2. Abre el juego una vez y espera a que termine la descarga y llegue al menú principal. Así se crean las carpetas.
+3. Cierra el juego por completo.
+4. Conecta el teléfono y vuelve a la misma carpeta: `Android/data/com.ea.game.pvz2_rfl/files/No_Backup`.
+5. Pega ahí tu `pp.dat` y acepta reemplazar el que ya existe.
+6. Abre el juego. Debería aparecer tu partida.
+
+Guarda la copia de la computadora hasta comprobar que todo está bien.
 
 ## Qué puedes hacer
 
@@ -49,9 +102,19 @@ Antiguo Egipto, Mares Piratas, Salvaje Oeste y Futuro Lejano. Los tres últimos 
 
 Abre un aviso en la sección «Issues» de esta página de GitHub. Ayuda mucho contar el mundo, el día, el gesto que hiciste y lo que dijo el narrador. No escribas datos personales: los avisos son públicos.
 
+## Gracias
+
+Este mod ha llevado mucho trabajo y esfuerzo. Gracias por sus aportes, por probarlo, por avisar de los fallos y por toda su ayuda.
+
+## Apoyar el proyecto
+
+El mod es gratis. Si quieres apoyarme con una donación voluntaria, pronto pondré aquí el enlace.
+
 ## Créditos y aviso legal
 
 Mod desarrollado por Moshe, con ayuda de Claude.
+
+Reflourished es obra de su propio equipo. Gracias a ellos por el juego.
 
 Es un proyecto de aficionados, sin relación con Electronic Arts, PopCap ni el equipo de Reflourished. Plantas contra Zombis es una marca de sus dueños.
 
