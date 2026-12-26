@@ -10,7 +10,7 @@ El mod solo lee lo que pasa en el juego y hace toques normales por ti. No regala
 
 ## Descargar
 
-- [Descargar Plants vs. Zombies 2 accesible, versión 1.0, APK para Android](https://github.com/moshe-mots/pvz2-accesible/releases/download/v1.0/Plants-vs-Zombies-2-version-1.0-accesible.apk). Pesa poco más de 1 mega.
+- [Descargar Plants vs. Zombies 2 accesible, versión 1.1, APK para Android](https://github.com/moshe-mots/pvz2-accesible/releases/download/v1.1/Plants-vs-Zombies-2-version-1.1-accesible.apk). Pesa poco más de 1 mega.
 - [Ver todas las versiones](https://github.com/moshe-mots/pvz2-accesible/releases).
 
 Este APK es el instalador del mod. No trae el juego dentro: tienes que descargar también el APK de Reflourished 1.5.0. Más abajo están los enlaces y todos los pasos.
@@ -115,6 +115,7 @@ Antiguo Egipto, Mares Piratas, Salvaje Oeste y Futuro Lejano. Los tres últimos 
 - Dos dedos a los lados: cambiar de sección, donde haya secciones.
 - Toque con dos dedos: callar la voz.
 - Dos dedos quietos durante dos segundos: apagar o encender el narrador.
+- Tres dedos hacia arriba: repetir lo último que dijo el juego. También funciona en el tablero.
 
 ## Gestos en el tablero
 
@@ -123,6 +124,7 @@ Antiguo Egipto, Mares Piratas, Salvaje Oeste y Futuro Lejano. Los tres últimos 
 - Doble toque: plantar.
 - Un toque: oír cómo vas.
 - Dos dedos hacia arriba: congelar el juego o soltarlo.
+- Toque con tres dedos: oír los zombis de tu fila.
 - Doble toque manteniendo el segundo: abrir el menú de la casilla.
 
 ## Cómo avisar de un fallo
