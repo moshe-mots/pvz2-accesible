@@ -10,7 +10,7 @@ El mod solo lee lo que pasa en el juego y hace toques normales por ti. No regala
 
 ## Descargar
 
-- [Descargar Plants vs. Zombies 2 accesible, versión 1.5, APK para Android](https://github.com/moshe-mots/pvz2-accesible/releases/download/v1.5/Plants-vs-Zombies-2-version-1.5-accesible.apk). Pesa poco más de 1 mega.
+- [Descargar Plants vs. Zombies 2 accesible, versión 1.6, APK para Android](https://github.com/moshe-mots/pvz2-accesible/releases/download/v1.6/Plants-vs-Zombies-2-version-1.6-accesible.apk). Pesa poco más de 1 mega.
 - [Ver todas las versiones](https://github.com/moshe-mots/pvz2-accesible/releases).
 
 Este APK es el instalador del mod. No trae el juego dentro: el instalador te lleva a la descarga de Reflourished 1.5.0. Más abajo están todos los pasos.
@@ -100,6 +100,10 @@ Guarda la copia de la computadora hasta comprobar que todo está bien.
 - Recorrer el tablero casilla por casilla y oír qué planta o qué zombi hay.
 - Elegir tus plantas, plantar y dar nutrientes.
 - Congelar el juego para pensar con calma.
+- Cuidar el jardín zen: sembrar, regar, acelerar y usar tus plantas.
+- Jugar los minijuegos Rompejarrones y Yo, zombi, con sus potenciadores.
+- Oír qué zombis vienen en un nivel o en un mundo.
+- Consultar la ayuda del mod, por temas, dentro del juego.
 - Moverte por el mapa, la tienda y los menús.
 - Oír en español textos que el juego trae en inglés.
 - Oír sonidos que te ayudan a ubicar a los zombis.
@@ -119,6 +123,19 @@ Antiguo Egipto, Mares Piratas, Salvaje Oeste y Futuro Lejano. Los tres últimos 
 - Toque con dos dedos: callar la voz.
 - Dos dedos quietos durante dos segundos: apagar o encender el narrador.
 - Tres dedos hacia arriba: repetir lo último que dijo el juego. También funciona en el tablero.
+- Toque con tres dedos: oír los zombis que vienen, en el mapa y al escoger plantas.
+- Tres dedos hacia abajo: abrir la ayuda del mod. También funciona en el tablero, y la ayuda está además al final del menú principal.
+
+## Gestos al escoger plantas
+
+- Dos dedos hacia arriba o hacia abajo: cambiar de fila.
+- Un dedo hacia abajo: abrir los botones de esa pantalla, como a por ellos y pausa.
+
+## Gestos en el jardín zen
+
+- Un dedo a los lados: cambiar de maceta.
+- Doble toque: sembrar, regar o usar la planta.
+- Dos toques, manteniendo el segundo: abrir el submenú de la maceta, para acelerar la planta, usar la abeja o quitarla.
 
 ## Gestos en el tablero
 
@@ -128,7 +145,7 @@ Antiguo Egipto, Mares Piratas, Salvaje Oeste y Futuro Lejano. Los tres últimos 
 - Un toque: oír cómo vas.
 - Dos dedos hacia arriba: congelar el juego o soltarlo.
 - Toque con tres dedos: oír los zombis de tu fila.
-- Doble toque manteniendo el segundo: abrir el menú de la casilla.
+- Dos toques, manteniendo el segundo: abrir el submenú, en cualquier casilla.
 
 ## Cómo avisar de un fallo
 
