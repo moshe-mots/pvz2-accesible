@@ -101,7 +101,6 @@ Guarda la copia de la computadora hasta comprobar que todo está bien.
 - Elegir tus plantas, plantar y dar nutrientes.
 - Congelar el juego para pensar con calma.
 - Cuidar el jardín zen: sembrar, regar, acelerar y usar tus plantas.
-- Jugar los minijuegos Rompejarrones y Yo, zombi, con sus potenciadores.
 - Oír qué zombis vienen en un nivel o en un mundo.
 - Consultar la ayuda del mod, por temas, dentro del juego.
 - Moverte por el mapa, la tienda y los menús.
