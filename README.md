@@ -10,10 +10,10 @@ El mod solo lee lo que pasa en el juego y hace toques normales por ti. No regala
 
 ## Descargar
 
-- [Descargar Plants vs. Zombies 2 accesible, versión 1.3, APK para Android](https://github.com/moshe-mots/pvz2-accesible/releases/download/v1.3/Plants-vs-Zombies-2-version-1.3-accesible.apk). Pesa poco más de 1 mega.
+- [Descargar Plants vs. Zombies 2 accesible, versión 1.4, APK para Android](https://github.com/moshe-mots/pvz2-accesible/releases/download/v1.4/Plants-vs-Zombies-2-version-1.4-accesible.apk). Pesa poco más de 1 mega.
 - [Ver todas las versiones](https://github.com/moshe-mots/pvz2-accesible/releases).
 
-Este APK es el instalador del mod. No trae el juego dentro: tienes que descargar también el APK de Reflourished 1.5.0. Más abajo están los enlaces y todos los pasos.
+Este APK es el instalador del mod. No trae el juego dentro: el instalador te lleva a la descarga de Reflourished 1.5.0. Más abajo están todos los pasos.
 
 La versión de Windows vendrá después. El mod sigue mejorando y puede tener fallos.
 
@@ -41,21 +41,18 @@ Por ahora esa versión no lleva el narrador. Más adelante publicaremos aquí el
 
 Todo se hace desde el teléfono. Usa TalkBack durante la instalación, porque el narrador del mod solo habla dentro del juego.
 
-1. Si ya juegas Reflourished, guarda antes tu partida. Los pasos están en la sección siguiente.
-2. Descarga el APK de Reflourished 1.5.0 con los enlaces de arriba. No hace falta que lo instales, solo que esté en tu teléfono.
-3. Descarga el APK accesible de esta página, instálalo y ábrelo. Android puede avisarte de que viene de fuera de la tienda.
-4. El instalador te ofrece buscar solo el archivo del paso 2. Pulsa «Dar permiso», activa la opción de permitir y vuelve atrás. Si prefieres no dar el permiso, pulsa «Ahora no» y elige tú el archivo con «Elegir el APK de Reflourished». Si no encuentra el archivo, pulsa «Descargar»: te lleva a la descarga correcta. Cuando termine, vuelve al instalador.
-5. Espera a que diga que la versión accesible está lista. Puede tardar un minuto.
-6. Si te aparece el botón «Desinstalar el juego anterior», es que tienes otro Reflourished instalado. Púlsalo solo si ya guardaste tu partida.
-7. Pulsa «Instalar la versión accesible» y confirma. La primera vez, Android te pide permiso para instalar aplicaciones: actívalo y vuelve atrás.
-8. Pulsa «Abrir el juego» y apaga TalkBack. La primera vez el juego descarga muchos datos.
+1. Si ya juegas Reflourished, guarda antes tu partida. Los pasos están en la sección «guardar tu partida», más abajo.
+2. Descarga el APK accesible de esta página, instálalo y ábrelo. Android puede avisarte de que viene de fuera de la tienda.
+3. Pulsa «Descargar Reflourished» e instala el juego. Si Google avisa de que no puede analizar el archivo, pulsa «Descargar de todos modos». Si ya tienes instalado Reflourished 1.5.0, sáltate este paso.
+4. No abras el juego todavía. Vuelve al instalador y espera a que diga que la versión accesible está lista.
+5. Pulsa «Cambiar por la versión accesible» y confirma. Se quita el Reflourished normal y se instala el accesible en su lugar. La primera vez, Android te pide permiso para instalar aplicaciones: actívalo y vuelve atrás.
+6. Pulsa «Abrir el juego» y apaga TalkBack. La primera vez el juego descarga muchos datos.
 
-### Por qué hace falta el APK del juego
+### Por qué hay que instalar antes el juego
 
-El juego no es mío, así que no lo publico aquí. El instalador lleva solo los cambios del mod y los une con tu propia copia del juego. Por eso necesita encontrar el APK original en tu teléfono. El permiso para ver tus archivos solo se usa para buscarlo: el instalador no cambia, borra ni envía ninguno de tus archivos.
+El juego no es mío, así que no lo publico aquí. El instalador lleva solo los cambios del mod y los une con una copia del Reflourished que tienes instalado. Android no permite cambiar un juego ya instalado, y por eso hay que quitar el normal y poner el accesible.
 
-Tiene que ser exactamente el APK original de Reflourished 1.5.0. Si no lo encuentra, o si es otro archivo o se descargó a medias, el instalador te avisa y no cambia nada. Solo hace falta una vez: el instalador guarda una copia para las actualizaciones.
-
+Tiene que ser exactamente Reflourished 1.5.0. Si es otra versión, el instalador te avisa y no cambia nada. Solo hace falta una vez: el instalador guarda una copia para las actualizaciones. También puedes usar un archivo descargado, con «Elegir el APK a mano».
 ## Cómo actualizar
 
 No borres el instalador. Cada vez que lo abres, busca en esta página si hay una versión nueva. Si la hay, pulsa «Actualizar el mod» y confirma.
