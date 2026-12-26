@@ -8,11 +8,14 @@ PvZ2 Accesible es un mod para que las personas ciegas puedan jugar Plantas contr
 
 El mod solo lee lo que pasa en el juego y hace toques normales por ti. No regala monedas ni cambia las reglas.
 
-## Estado del proyecto
+## Descargar
 
-La primera versión será para Android. El mod ya funciona, pero la descarga para todos todavía se está preparando y aparecerá en esta página. La versión de Windows vendrá después.
+- [Descargar Plants vs. Zombies 2 accesible, versión 1.0, APK para Android](https://github.com/moshe-mots/pvz2-accesible/releases/download/v1.0/Plants-vs-Zombies-2-version-1.0-accesible.apk). Pesa poco más de 1 mega.
+- [Ver todas las versiones](https://github.com/moshe-mots/pvz2-accesible/releases).
 
-El mod sigue en pruebas y puede tener fallos.
+Este APK es el instalador del mod. No trae el juego dentro: tienes que descargar también el APK de Reflourished 1.5.0. Más abajo están los enlaces y todos los pasos.
+
+La versión de Windows vendrá después. El mod sigue mejorando y puede tener fallos.
 
 ## El juego: Reflourished
 
@@ -34,20 +37,34 @@ Necesitas la versión 1.5.0 y un teléfono Android de 64 bits. La primera vez, e
 
 Por ahora esa versión no lleva el narrador. Más adelante publicaremos aquí el mod para Windows.
 
-## Cómo se instalará el mod
+## Cómo instalar el mod
 
-Todo se hará desde el teléfono, sin computadora:
+Todo se hace desde el teléfono. Usa TalkBack durante la instalación, porque el narrador del mod solo habla dentro del juego.
 
-1. Descargas el APK de Reflourished 1.5.0.
-2. Descargas de esta página el instalador del mod.
-3. El instalador une el mod con tu copia del juego y crea la versión accesible.
-4. Instalas esa versión.
+1. Si ya juegas Reflourished, guarda antes tu partida. Los pasos están en la sección siguiente.
+2. Descarga el APK de Reflourished 1.5.0 con los enlaces de arriba. No hace falta que lo instales, solo que esté en tu teléfono.
+3. Descarga el APK accesible de esta página, instálalo y ábrelo. Android puede avisarte de que viene de fuera de la tienda.
+4. Pulsa «Elegir el APK de Reflourished» y busca el archivo que descargaste en el paso 2. Suele estar en la carpeta Descargas.
+5. Espera a que diga que la versión accesible está lista. Puede tardar un minuto.
+6. Si te aparece el botón «Desinstalar el juego anterior», es que tienes otro Reflourished instalado. Púlsalo solo si ya guardaste tu partida.
+7. Pulsa «Instalar la versión accesible» y confirma. La primera vez, Android te pide permiso para instalar aplicaciones: actívalo y vuelve atrás.
+8. Pulsa «Abrir el juego» y apaga TalkBack. La primera vez el juego descarga muchos datos.
 
-El instalador todavía no está disponible.
+### Por qué tienes que elegir el APK del juego
+
+El juego no es mío, así que no lo publico aquí. El instalador lleva solo los cambios del mod y los une con tu propia copia del juego. Por eso necesita que le digas dónde está el APK original.
+
+Tiene que ser exactamente el APK original de Reflourished 1.5.0. Si eliges otro archivo, o uno que se descargó a medias, el instalador te avisa y no cambia nada. Solo tienes que elegirlo una vez: el instalador guarda una copia para las actualizaciones.
+
+## Cómo actualizar
+
+No borres el instalador. Cada vez que lo abres, busca en esta página si hay una versión nueva. Si la hay, pulsa «Actualizar el mod» y confirma.
+
+El narrador también te avisa al abrir el juego cuando hay una versión nueva. Tu partida se conserva al actualizar.
 
 ## Si ya juegas Reflourished: guarda tu partida
 
-Si ya tienes el juego instalado, tendrás que desinstalarlo antes de poner la versión accesible. Al desinstalarlo se borra tu partida. Para no perderla, copia antes el archivo `pp.dat`.
+Si ya tienes el juego instalado, tendrás que desinstalarlo antes de instalar la versión accesible. Al desinstalarlo se borra tu partida. Para no perderla, copia antes el archivo `pp.dat`.
 
 La ruta del archivo en el teléfono es:
 
@@ -66,7 +83,7 @@ Muchos teléfonos no dejan abrir esa carpeta con el explorador de archivos. Lo m
 
 ### Después de instalar: pegar
 
-1. Desinstala el juego anterior e instala la versión accesible.
+1. Desinstala el juego anterior e instala la versión accesible, como se explica en «Cómo instalar el mod».
 2. Abre el juego una vez y espera a que termine la descarga y llegue al menú principal. Así se crean las carpetas.
 3. Cierra el juego por completo.
 4. Conecta el teléfono y vuelve a la misma carpeta: `Android/data/com.ea.game.pvz2_rfl/files/No_Backup`.
