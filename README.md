@@ -10,7 +10,7 @@ El mod solo lee lo que pasa en el juego y hace toques normales por ti. No regala
 
 ## Descargar
 
-- [Descargar Plants vs. Zombies 2 accesible, versión 1.6, APK para Android](https://github.com/moshe-mots/pvz2-accesible/releases/download/v1.6/Plants-vs-Zombies-2-version-1.6-accesible.apk). Pesa poco más de 1 mega.
+- [Descargar Plants vs. Zombies 2 accesible, versión 1.7, APK para Android](https://github.com/moshe-mots/pvz2-accesible/releases/download/v1.7/Plants-vs-Zombies-2-version-1.7-accesible.apk). Pesa poco más de 1 mega.
 - [Ver todas las versiones](https://github.com/moshe-mots/pvz2-accesible/releases).
 
 Este APK es el instalador del mod. No trae el juego dentro: el instalador te lleva a la descarga de Reflourished 1.5.0. Más abajo están todos los pasos.
@@ -97,8 +97,9 @@ Guarda la copia de la computadora hasta comprobar que todo está bien.
 
 ## Qué puedes hacer
 
-- Recorrer el tablero casilla por casilla y oír qué planta o qué zombi hay.
-- Elegir tus plantas, plantar y dar nutrientes.
+- Recorrer el tablero casilla por casilla y oír qué planta o qué zombi hay, y si está dañado, congelado o con otro efecto.
+- Oír cuántos soles tienes cada vez que se recogen.
+- Elegir tus plantas, viendo todas o solo las desbloqueadas, plantar y dar nutrientes.
 - Congelar el juego para pensar con calma.
 - Cuidar el jardín zen: sembrar, regar, acelerar y usar tus plantas.
 - Oír qué zombis vienen en un nivel o en un mundo.
@@ -121,14 +122,12 @@ Antiguo Egipto, Mares Piratas, Salvaje Oeste y Futuro Lejano. Los tres últimos 
 - Dos dedos a los lados: cambiar de sección, donde haya secciones.
 - Toque con dos dedos: callar la voz.
 - Dos dedos quietos durante dos segundos: apagar o encender el narrador.
-- Tres dedos hacia arriba: repetir lo último que dijo el juego. También funciona en el tablero.
-- Toque con tres dedos: oír los zombis que vienen, en el mapa y al escoger plantas.
-- Tres dedos hacia abajo: abrir la ayuda del mod. También funciona en el tablero, y la ayuda está además al final del menú principal.
+- Dos toques, manteniendo el segundo: abrir el submenú. Ahí puedes repetir lo último que dijo el juego, oír los zombis que vienen, en el mapa y al escoger plantas, y abrir los ajustes y la ayuda del mod. Los ajustes y la ayuda están también al final del menú principal.
 
 ## Gestos al escoger plantas
 
 - Dos dedos hacia arriba o hacia abajo: cambiar de fila.
-- Un dedo hacia abajo: abrir los botones de esa pantalla, como a por ellos y pausa.
+- Un dedo hacia abajo: abrir los botones de esa pantalla, como a por ellos y pausa, y elegir si ves todas las plantas o solo las desbloqueadas.
 
 ## Gestos en el jardín zen
 
@@ -143,8 +142,15 @@ Antiguo Egipto, Mares Piratas, Salvaje Oeste y Futuro Lejano. Los tres últimos 
 - Doble toque: plantar.
 - Un toque: oír cómo vas.
 - Dos dedos hacia arriba: congelar el juego o soltarlo.
-- Toque con tres dedos: oír los zombis de tu fila.
-- Dos toques, manteniendo el segundo: abrir el submenú, en cualquier casilla.
+- Dos toques, manteniendo el segundo: abrir el submenú, en cualquier casilla. Ahí puedes oír los zombis de tu fila.
+
+## Ajustes del mod
+
+- Un dedo a los lados: cambiar de ajuste.
+- Doble toque: cambiar su valor. Dos dedos a la derecha o a la izquierda lo suben o lo bajan.
+- Toque con dos dedos: salir.
+
+Puedes cambiar la velocidad de la voz, recoger los soles solos o a mano, qué avisos se dicen, los consejos del juego, los pitidos de los zombis y qué plantas ves al escoger.
 
 ## Cómo avisar de un fallo
 
