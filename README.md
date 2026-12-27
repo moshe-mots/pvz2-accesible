@@ -10,7 +10,7 @@ El mod solo lee lo que pasa en el juego y hace toques normales por ti. No regala
 
 ## Descargar
 
-- [Descargar Plants vs. Zombies 2 accesible, versión 1.7, APK para Android](https://github.com/moshe-mots/pvz2-accesible/releases/download/v1.7/Plants-vs-Zombies-2-version-1.7-accesible.apk). Pesa poco más de 1 mega.
+- [Descargar Plants vs. Zombies 2 accesible, versión 1.8, APK para Android](https://github.com/moshe-mots/pvz2-accesible/releases/download/v1.8/Plants-vs-Zombies-2-version-1.8-accesible.apk). Pesa poco más de 1 mega.
 - [Ver todas las versiones](https://github.com/moshe-mots/pvz2-accesible/releases).
 
 Este APK es el instalador del mod. No trae el juego dentro: el instalador te lleva a la descarga de Reflourished 1.5.0. Más abajo están todos los pasos.
@@ -103,6 +103,7 @@ Guarda la copia de la computadora hasta comprobar que todo está bien.
 - Congelar el juego para pensar con calma.
 - Cuidar el jardín zen: sembrar, regar, acelerar y usar tus plantas.
 - Oír qué zombis vienen en un nivel o en un mundo.
+- Jugar la Zona de infinito de cada mundo: oír las cartas, elegir una y saber tu récord entre niveles.
 - Consultar la ayuda del mod, por temas, dentro del juego.
 - Moverte por el mapa, la tienda y los menús.
 - Oír en español textos que el juego trae en inglés.
@@ -142,7 +143,14 @@ Antiguo Egipto, Mares Piratas, Salvaje Oeste y Futuro Lejano. Los tres últimos 
 - Doble toque: plantar.
 - Un toque: oír cómo vas.
 - Dos dedos hacia arriba: congelar el juego o soltarlo.
+- Un toque con tres dedos: oír los zombis de tu fila. En algunos teléfonos no funciona; por eso está también en el submenú.
 - Dos toques, manteniendo el segundo: abrir el submenú, en cualquier casilla. Ahí puedes oír los zombis de tu fila.
+
+## Gestos en la Zona de infinito
+
+- Un dedo a los lados: recorrer las cartas.
+- Doble toque: elegir una carta y oír lo que hace. Otro doble toque la acepta.
+- La carta tapada cuesta monedas del juego: el mod te pide confirmación antes de gastarlas.
 
 ## Ajustes del mod
 
