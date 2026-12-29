@@ -10,7 +10,7 @@ El mod solo lee lo que pasa en el juego y hace toques normales por ti. No regala
 
 ## Descargar
 
-- [Descargar Plants vs. Zombies 2 accesible, versión 1.9, APK para Android](https://github.com/moshe-mots/pvz2-accesible/releases/download/v1.9/Plants-vs-Zombies-2-version-1.9-accesible.apk). Pesa poco más de 1 mega.
+- [Descargar Plants vs. Zombies 2 accesible, versión 2.0, APK para Android](https://github.com/moshe-mots/pvz2-accesible/releases/download/v2.0/Plants-vs-Zombies-2-version-2.0-accesible.apk). Pesa poco más de 1 mega.
 - [Ver todas las versiones](https://github.com/moshe-mots/pvz2-accesible/releases).
 
 Este APK es el instalador del mod. No trae el juego dentro: el instalador te lleva a la descarga de Reflourished 1.5.0. Más abajo están todos los pasos.
