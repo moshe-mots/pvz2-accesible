@@ -10,7 +10,7 @@ El mod solo lee lo que pasa en el juego y hace toques normales por ti. No regala
 
 ## Descargar
 
-- [Descargar Plants vs. Zombies 2 accesible, versión 1.8, APK para Android](https://github.com/moshe-mots/pvz2-accesible/releases/download/v1.8/Plants-vs-Zombies-2-version-1.8-accesible.apk). Pesa poco más de 1 mega.
+- [Descargar Plants vs. Zombies 2 accesible, versión 1.9, APK para Android](https://github.com/moshe-mots/pvz2-accesible/releases/download/v1.9/Plants-vs-Zombies-2-version-1.9-accesible.apk). Pesa poco más de 1 mega.
 - [Ver todas las versiones](https://github.com/moshe-mots/pvz2-accesible/releases).
 
 Este APK es el instalador del mod. No trae el juego dentro: el instalador te lleva a la descarga de Reflourished 1.5.0. Más abajo están todos los pasos.
@@ -102,7 +102,7 @@ Guarda la copia de la computadora hasta comprobar que todo está bien.
 - Elegir tus plantas, viendo todas o solo las desbloqueadas, plantar y dar nutrientes.
 - Congelar el juego para pensar con calma.
 - Cuidar el jardín zen: sembrar, regar, acelerar y usar tus plantas.
-- Oír qué zombis vienen en un nivel o en un mundo.
+- Oír qué zombis vienen en un nivel o en un mundo, y qué hace cada uno.
 - Jugar la Zona de infinito de cada mundo: oír las cartas, elegir una y saber tu récord entre niveles.
 - Consultar la ayuda del mod, por temas, dentro del juego.
 - Moverte por el mapa, la tienda y los menús.
@@ -159,6 +159,11 @@ Antiguo Egipto, Mares Piratas, Salvaje Oeste y Futuro Lejano. Los tres últimos 
 - Toque con dos dedos: salir.
 
 Puedes cambiar la velocidad de la voz, recoger los soles solos o a mano, qué avisos se dicen, los consejos del juego, los pitidos de los zombis y qué plantas ves al escoger.
+
+También puedes personalizar el mod:
+
+- «Personalizar los gestos»: qué hace en la partida cada gesto, y si quieres gestos distintos en cada lado de la pantalla. Los gestos de esta página son los de fábrica.
+- «Personalizar los anuncios»: qué se dice y en qué orden, al pasar por una casilla y al preguntar cómo vas.
 
 ## Cómo avisar de un fallo
 
