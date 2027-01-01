@@ -4,18 +4,19 @@ Desarrollado por Moshe
 
 ## Qué es
 
-PvZ2 Accesible es un mod para que las personas ciegas puedan jugar Plantas contra Zombis 2 en Android, en su versión Reflourished. Un narrador en español lee los menús, el mapa y el tablero, y todo se maneja con gestos.
+PvZ2 Accesible es un mod para que las personas ciegas puedan jugar Plantas contra Zombis 2 en Android y en Windows, en su versión Reflourished. Un narrador en español lee los menús, el mapa y el tablero. En el teléfono todo se maneja con gestos, y en la computadora, con el teclado.
 
 El mod solo lee lo que pasa en el juego y hace toques normales por ti. No regala monedas ni cambia las reglas.
 
 ## Descargar
 
 - [Descargar Plants vs. Zombies 2 accesible, versión 2.1, APK para Android](https://github.com/moshe-mots/pvz2-accesible/releases/download/v2.1/Plants-vs-Zombies-2-version-2.1-accesible.apk). Pesa poco más de 1 mega.
+- [Descargar Plants vs. Zombies 2 accesible para Windows, versión 1.0, archivo ZIP](https://github.com/moshe-mots/pvz2-accesible/releases/download/windows/PvZ2-accesible-Windows-1.0.zip). Pesa unos 34 megas.
 - [Ver todas las versiones](https://github.com/moshe-mots/pvz2-accesible/releases).
 
-Este APK es el instalador del mod. No trae el juego dentro: el instalador te lleva a la descarga de Reflourished 1.5.0. Más abajo están todos los pasos.
+El APK es el instalador del mod para Android. No trae el juego dentro: el instalador te lleva a la descarga de Reflourished 1.5.0. El de Windows tampoco lo trae: lo descarga desde su menú. Más abajo están todos los pasos.
 
-La versión de Windows vendrá después. El mod sigue mejorando y puede tener fallos.
+La versión de Windows es la primera que se publica. El mod sigue mejorando y puede tener fallos.
 
 ## El juego: Reflourished
 
@@ -35,9 +36,34 @@ Necesitas la versión 1.5.0 y un teléfono Android de 64 bits. La primera vez, e
 
 - [Reflourished para Windows, proyecto Reflourished-Darwin](https://github.com/oenderg/Reflourished-Darwin/releases/latest). Es de otro autor y está en inglés.
 
-Por ahora esa versión no lleva el narrador. Más adelante publicaremos aquí el mod para Windows.
+No hace falta que la descargues tú: el menú del mod para Windows lo hace por ti.
 
-## Cómo instalar el mod
+## Cómo instalar el mod en Windows
+
+Necesitas Windows 10 u 11 de 64 bits. El mod habla con NVDA; si NVDA no está abierto, usa la voz de Windows.
+
+1. Descarga el ZIP de Windows de esta página y extráelo entero en una carpeta tuya, por ejemplo en Documentos.
+2. Abre «PvZ2 accesible.exe». Windows puede avisarte de que no conoce el programa.
+3. En el menú del mod, elige «Descargar el juego» con las flechas y Enter. Son unos 40 megas.
+4. Elige «Jugar». La primera vez el juego descarga sus datos, unos 1300 megas, y el mod te dice cuánto lleva.
+
+El menú del mod tiene también actualizar, ajustes y ayuda. Cada vez que lo abres, el mod busca si hay una versión nueva; si la hay, la descarga, la pone y se vuelve a abrir solo. Tu partida y tus ajustes no se tocan.
+
+### Teclas en Windows
+
+- Flechas: moverse por los menús y por las casillas.
+- Enter: activar o plantar.
+- Tab: pasar al grupo siguiente; en la partida, abrir el menú de la casilla.
+- Escape: volver atrás; en la partida, pausa.
+- Espacio: repetir; en la partida, oír cómo vas.
+- Avanzar página y retroceder página, o los números: cambiar de planta.
+- Retroceso: congelar el juego o soltarlo.
+- F1: ayuda del mod, por temas, con todas las teclas.
+- F2: ajustes del mod.
+- F3: empezar el nivel.
+- F4: oír los zombis que vienen.
+
+## Cómo instalar el mod en Android
 
 Todo se hace desde el teléfono. Usa TalkBack durante la instalación, porque el narrador del mod solo habla dentro del juego.
 
@@ -54,7 +80,7 @@ El juego no es mío, así que no lo publico aquí. El instalador lleva solo los 
 
 Tiene que ser exactamente Reflourished 1.5.0. Si es otra versión, el instalador te avisa y no cambia nada. Solo hace falta una vez: el instalador guarda una copia para las actualizaciones. También puedes usar un archivo descargado, con «Elegir el APK a mano».
 
-## Cómo actualizar
+## Cómo actualizar en Android
 
 No borres el instalador. Cada vez que lo abres, busca en esta página si hay una versión nueva. Si la hay, pulsa «Actualizar el mod» y confirma.
 
@@ -88,7 +114,7 @@ Muchos teléfonos no dejan abrir esa carpeta con el explorador de archivos. Lo m
 ### Devolver la partida
 
 1. En el instalador, pulsa «Cambiar por la versión accesible» y luego «Ya tengo la copia». Elige tu archivo `pp.dat`.
-2. Continúa con la instalación, como se explica en «Cómo instalar el mod».
+2. Continúa con la instalación, como se explica en «Cómo instalar el mod en Android».
 3. Abre el juego la primera vez desde el instalador, con «Abrir el juego». El narrador te dice que tu partida está de vuelta.
 
 Si ya habías instalado la versión accesible, cierra el juego y usa el botón «Elegir mi partida guardada» del instalador. Te pregunta antes de cambiar la partida que tengas.
