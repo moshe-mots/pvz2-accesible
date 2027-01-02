@@ -10,13 +10,13 @@ El mod solo lee lo que pasa en el juego y hace toques normales por ti. No regala
 
 ## Descargar
 
-- [Descargar Plants vs. Zombies 2 accesible, versión 2.1, APK para Android](https://github.com/moshe-mots/pvz2-accesible/releases/download/v2.1/Plants-vs-Zombies-2-version-2.1-accesible.apk). Pesa poco más de 1 mega.
-- [Descargar Plants vs. Zombies 2 accesible para Windows, versión 1.0, archivo ZIP](https://github.com/moshe-mots/pvz2-accesible/releases/download/windows/PvZ2-accesible-Windows-1.0.zip). Pesa unos 34 megas.
+- [Descargar Plants vs. Zombies 2 accesible, versión 2.2, APK para Android](https://github.com/moshe-mots/pvz2-accesible/releases/download/v2.2/Plants-vs-Zombies-2-version-2.2-accesible.apk). Pesa poco más de 1 mega.
+- [Descargar Plants vs. Zombies 2 accesible para Windows, versión 1.1, archivo ZIP](https://github.com/moshe-mots/pvz2-accesible/releases/download/windows/PvZ2-accesible-Windows-1.1.zip). Pesa unos 34 megas.
 - [Ver todas las versiones](https://github.com/moshe-mots/pvz2-accesible/releases).
 
 El APK es el instalador del mod para Android. No trae el juego dentro: el instalador te lleva a la descarga de Reflourished 1.5.0. El de Windows tampoco lo trae: lo descarga desde su menú. Más abajo están todos los pasos.
 
-La versión de Windows es la primera que se publica. El mod sigue mejorando y puede tener fallos.
+El mod sigue mejorando y puede tener fallos.
 
 ## El juego: Reflourished
 
@@ -58,6 +58,7 @@ El menú del mod tiene también actualizar, ajustes y ayuda. Cada vez que lo abr
 - Espacio: repetir; en la partida, oír cómo vas.
 - Avanzar página y retroceder página, o los números: cambiar de planta.
 - Retroceso: congelar el juego o soltarlo.
+- Potenciadores: están en el menú de la casilla y atacan solos, empezando por el zombi más cercano a la casa. Con F2 puedes apagarlo y apuntar tú, con Control y las flechas.
 - F1: ayuda del mod, por temas, con todas las teclas.
 - F2: ajustes del mod.
 - F3: empezar el nivel.
