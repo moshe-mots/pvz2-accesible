@@ -1,10 +1,6 @@
 name: Publicar Windows
+# Une las partes del borrador "windows-preparacion", comprueba la huella y cambia los archivos del release "windows". Nunca lo marca como el ultimo.
 on:
-  schedule: # se adelanta y espera hasta las 13:00 UTC del 1 de enero de 2027, porque GitHub suele arrancar tarde
-    - cron: '17 12 1 1 *'
-    - cron: '41 12 1 1 *'
-    - cron: '7 13 1 1 *'
-    - cron: '33 13 1 1 *'
   workflow_dispatch:
     inputs:
       modo:
@@ -19,32 +15,28 @@ concurrency:
 jobs:
   publicar:
     runs-on: ubuntu-latest
-    timeout-minutes: 90
+    timeout-minutes: 20
     env:
       GH_TOKEN: ${{ github.token }}
       REPO: ${{ github.repository }}
-      MODO: ${{ github.event_name == 'schedule' && 'publicar' || inputs.modo }}
-      EVENTO: ${{ github.event_name }}
+      MODO: ${{ inputs.modo }}
     steps:
-      - uses: actions/checkout@v4
       - name: Publicar
         run: |
           set -euo pipefail
-          if [ "$EVENTO" = schedule ] && [ "$(date -u +%Y)" != 2027 ]; then echo "No es el año"; exit 0; fi
-          if gh api "repos/$REPO/releases/tags/windows" >/dev/null 2>&1; then echo "Ya estaba publicada"; exit 0; fi
           mkdir -p "$RUNNER_TEMP/p"; P="$RUNNER_TEMP/p"
           gh api --paginate "repos/$REPO/releases" --jq '.[] | select(.draft and .tag_name=="windows-preparacion")' > "$P/borrador.json"
           ID=$(jq -r .id "$P/borrador.json"); test -n "$ID"
           jq -r '.assets[] | "\(.name) \(.url)"' "$P/borrador.json" | while read -r n u; do gh api -H 'Accept: application/octet-stream' "$u" > "$P/$n"; done
           ls -l "$P"
-          Z=$(sed -n 's/^archivo=//p' "$P/version-windows.txt"); H=$(sed -n 's/^sha256=//p' "$P/version-windows.txt")
+          Z=$(sed -n 's/^archivo=//p' "$P/version-windows.txt"); H=$(sed -n 's/^sha256=//p' "$P/version-windows.txt"); N=$(sed -n 's/^nombre=//p' "$P/version-windows.txt")
           cat "$P"/parte-1.bin "$P"/parte-2.bin "$P"/parte-3.bin "$P"/parte-4.bin > "$P/$Z"
           echo "$H  $P/$Z" | sha256sum -c -
-          test -s "$P/README.md"; test -s "$P/index.html"; test -s "$P/notas-windows-1.0.md"
+          test -s "$P/notas-windows.md"
           if [ "$MODO" != publicar ]; then echo "ENSAYO BIEN: no se publica nada"; exit 0; fi
-          if [ "$EVENTO" = schedule ]; then F=$(( $(date -u -d '2027-01-01T13:00:00Z' +%s) - $(date -u +%s) )); if [ "$F" -gt 0 ]; then sleep "$F"; fi; fi
-          gh release create windows "$P/$Z" "$P/version-windows.txt" --repo "$REPO" --target main --latest=false --title "PvZ2 Accesible para Windows, versión 1.0" --notes-file "$P/notas-windows-1.0.md"
-          cp "$P/README.md" "$P/index.html" .
-          git config user.name 'github-actions[bot]'; git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
-          git add README.md index.html; git commit -m 'Versión 1.0 para Windows'; git pull --rebase origin main; git push origin HEAD:main
+          gh release upload windows "$P/$Z" --repo "$REPO" --clobber
+          gh release upload windows "$P/version-windows.txt" --repo "$REPO" --clobber
+          gh release edit windows --repo "$REPO" --title "PvZ2 Accesible para Windows, versión $N" --notes-file "$P/notas-windows.md"
+          gh release view windows --repo "$REPO" --json assets --jq '.assets[].name' | grep '^PvZ2-accesible-Windows-.*\.zip$' | grep -vxF "$Z" | while read -r v; do gh release delete-asset windows "$v" --repo "$REPO" --yes; done || true
           gh api -X DELETE "repos/$REPO/releases/$ID"
+          echo "ultimo: $(gh api "repos/$REPO/releases/latest" --jq .tag_name)"
